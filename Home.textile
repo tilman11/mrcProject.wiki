@@ -1,0 +1,9 @@
+# Inhalt
+1. Setup
+1.1. WSL
+1.2. Git
+1.3. Docker
+1.4. Django
+2. Lastenheft
+3. Work in Progress
+4. Doku
